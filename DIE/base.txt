@@ -1,0 +1,16 @@
+create table autentifica
+(
+id int,
+usuario varchar(25),
+clave varchar(25)
+)
+
+create table persona
+(
+ci varchar(15),
+nombre varchar(30),
+apellido varchar(30),
+IdAutentificacion int
+)
+INSERT INTO `persona` (`ci`, `nombre`, `apellido`, `IdAutentificacion`) VALUES ('15125114', 'Diego', 'Hernan', '1'), ('1234', 'Cris', 'Callejas', '2');
+INSERT INTO `autentifica` (`id`, `usuario`, `clave`) VALUES ('1', 'dieher', '1234'), ('2', 'criscallejas', '1234'); 
